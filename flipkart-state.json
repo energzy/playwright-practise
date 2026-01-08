@@ -1,0 +1,275 @@
+{
+  "cookies": [
+    {
+      "name": "Network-Type",
+      "value": "4g",
+      "domain": ".flipkart.com",
+      "path": "/apple-iphone-16-black-128-gb/p",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "Network-Type",
+      "value": "4g",
+      "domain": ".flipkart.com",
+      "path": "/apple-iphone-16-pink-128-gb/p",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "Network-Type",
+      "value": "4g",
+      "domain": ".flipkart.com",
+      "path": "/checkout",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "T",
+      "value": "TI176770516504300182550351701152658135133530116476904368744487006310",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1799241188.933741,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "K-ACTION",
+      "value": "null",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1783483664.934093,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "vh",
+      "value": "720",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1799241165.624443,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "vw",
+      "value": "1280",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1799241165.624935,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dpr",
+      "value": "1",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1799241165.625012,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "Network-Type",
+      "value": "4g",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "isH2EnabledBandwidth",
+      "value": "false",
+      "domain": "www.flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "h2NetworkBandwidth",
+      "value": "9",
+      "domain": "www.flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "at",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImQ2Yjk5NDViLWZmYTEtNGQ5ZC1iZDQyLTFkN2RmZTU4ZGNmYSJ9.eyJleHAiOjE3Njk0MzMxNzIsImlhdCI6MTc2NzcwNTE3MiwiaXNzIjoia2V2bGFyIiwianRpIjoiODQ3MTZmMzMtYzQ4Yi00NDJiLWEzZGYtZjNkMDhjM2IyMzY1IiwidHlwZSI6IkFUIiwiZElkIjoiVEkxNzY3NzA1MTY1MDQzMDAxODI1NTAzNTE3MDExNTI2NTgxMzUxMzM1MzAxMTY0NzY5MDQzNjg3NDQ0ODcwMDYzMTAiLCJrZXZJZCI6IlZJM0Q5OTEwNjRGMzA0NDFDNzkxNzU0RTZCNTdDQkFCNDgiLCJ0SWQiOiJtYXBpIiwidnMiOiJMTyIsInoiOiJDSCIsIm0iOnRydWUsImdlbiI6NH0.34uBu3-OPRTYieEr0CfT47kgnG9IiR6H2FmSnchuNo4",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1783257191.285971,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rt",
+      "value": "null",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1783257191.286228,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "vd",
+      "value": "VI3D991064F30441C791754E6B57CBAB48-1767705172849-1.1767705172.1767705172.151541512",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1783483648.758324,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "demdex",
+      "value": "82579980363724411942553334207225436701",
+      "domain": ".demdex.net",
+      "path": "/",
+      "expires": 1783257173.468831,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AMCVS_17EB401053DAF4840A490D4C%40AdobeOrg",
+      "value": "1",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AMCV_17EB401053DAF4840A490D4C%40AdobeOrg",
+      "value": "-227196251%7CMCIDTS%7C20460%7CMCMID%7C82562000816231944042550977631255218515%7CMCAAMLH-1768309973%7C12%7CMCAAMB-1768309973%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1767712373s%7CNONE%7CMCAID%7CNONE",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1802265173.880082,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.2020506630.1767705176",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1775481176,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUn_YdFfxR2FvXZkfMoVJSMQ4BuMdyCyQlXgUNlH4SWMD2XAIMby70XmyHRQ",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1802265176.393604,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "pt_seen",
+      "value": "true",
+      "domain": "www.flipkart.com",
+      "path": "/",
+      "expires": 1767706979,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ud",
+      "value": "6.TgT7YT6xQBy0GgnAGjqTbSn46hnU2pBg3Xd4bdV6xmEsLDdyYKd2y9nFsiVrJa51Z7q760YlvlV50QnWByFBKrYQ7l9G28B5A7iLItnezdYBUtOUEi6Ko1D3srAoYkGNVC3lrpn76u4UyIip0dRinlVg7Jx4_9YL5bEtt9CNv6RcNldz41cXzWp-NddUMeHwQqbvdCTKhptDgnXK3oC5tzkUIhOht_qDEzvBTg0Oy0VnNjN1cHWEG4GQOwsVV6PlqwDB7bGnnKPGDOR6SNHXj7-tc1sVokYYX5h7mfKCss0KRKzkSl7w3kCRspkBM28o",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1783257184.426132,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "s_sq",
+      "value": "flipkart-prd%3D%2526pid%253Dwww.flipkart.com%25253Aapple-iphone-16-pink-128-gb%25253Ap%25253Aitmc2e910b4d0b1c%2526pidt%253D1%2526oid%253DPLACE%252520ORDER%2526oidt%253D3%2526ot%253DSUBMIT",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "S",
+      "value": "d1t12Pyk/PwNXdj8/PwJ+Uiw/P1m3hLJ6+xP6UI15yHzYYfLogAMG7OI8JdpiwTHwFOtKXM9J48PVIJcNBjfLwNbVIg==",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1783257191.286313,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SN",
+      "value": "VI3D991064F30441C791754E6B57CBAB48.TOK4800F475C02D433D981E9183A41A042C.1767705191609.LO",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1783257191.286394,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.flipkart.com",
+      "localStorage": [
+        {
+          "name": "pincodes",
+          "value": "[\"242001\"]"
+        },
+        {
+          "name": "isLoggedIn",
+          "value": "false"
+        },
+        {
+          "name": "lastBTCallTime",
+          "value": "\"1767705175258\""
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"creationTimeMs\":1767705176274},\"expires\":1775481176274}}"
+        },
+        {
+          "name": "NRBA_SESSION",
+          "value": "{\"value\":\"7e3aac7631127460\",\"inactiveAt\":1767706990926,\"expiresAt\":1767719569484,\"updatedAt\":1767705190926,\"sessionReplay\":0,\"sessionTraceMode\":0,\"custom\":{}}"
+        },
+        {
+          "name": "lastHeartbeatSentTime",
+          "value": "\"1767705173477\""
+        }
+      ]
+    }
+  ]
+}
